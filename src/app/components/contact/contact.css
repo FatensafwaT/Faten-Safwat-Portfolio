@@ -1,0 +1,11 @@
+a {
+  color: #d88ca5;
+  text-decoration: none;
+  transition: color 0.3s;
+  font-size: 1.1rem; 
+  font-weight: 500;
+}
+
+a:hover {
+  color: #f4a1b0;
+}

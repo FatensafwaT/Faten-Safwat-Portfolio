@@ -1,0 +1,16 @@
+.footer {
+  background-color: #fff0f5; 
+  color: #e07b91; 
+  font-size: 0.9rem;
+}
+
+.footer a {
+  color: #d88ca5; 
+  text-decoration: none;
+  margin: 0 0.5rem;
+  transition: color 0.3s;
+}
+
+.footer a:hover {
+  color: #f4a1b0; 
+}

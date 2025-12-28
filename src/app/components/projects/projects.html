@@ -1,0 +1,17 @@
+<div class="container mt-5">
+  <h2 class="text-center mb-4">My Projects</h2>
+
+  <div class="row">
+    <div class="col-lg-4 col-md-6 mb-4" *ngFor="let project of projects">
+      <div class="card h-100 shadow-sm project-card">
+        <img [src]="project.image" class="card-img-top" alt="{{ project.title }}">
+        <div class="card-body text-center">
+          <h5 class="card-title">{{ project.title }}</h5>
+          <p class="card-text">{{ project.description }}</p>
+          <a [href]="project.github" target="_blank" class="btn btn-outline-primary btn-sm me-2">GitHub</a>
+          <a *ngIf="project.demo" [href]="project.demo" target="_blank" class="btn btn-outline-success btn-sm">Live Demo</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

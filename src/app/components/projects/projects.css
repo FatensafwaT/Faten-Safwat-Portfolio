@@ -1,0 +1,40 @@
+.project-card {
+  border-radius: 16px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.card-title {
+  color: #e07b91; /* Soft Pink */
+}
+
+.card-text {
+  color: #d88ca5; /* Muted Pink */
+}
+
+.btn-outline-primary {
+  border-color: #e07b91;
+  color: #e07b91;
+}
+
+.btn-outline-primary:hover {
+  background-color: #e07b91;
+  color: #fff;
+}
+
+.btn-outline-success {
+  border-color: #f4a1b0;
+  color: #f4a1b0;
+}
+
+.btn-outline-success:hover {
+  background-color: #f4a1b0;
+  color: #fff;
+}
+h2{
+  color: #e07b91;
+}

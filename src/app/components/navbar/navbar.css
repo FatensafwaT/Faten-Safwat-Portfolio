@@ -1,0 +1,37 @@
+.navbar {
+  background-color: #fff0f5; 
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.navbar-brand {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #e07b91; /* Soft Pink */
+  transition: color 0.3s;
+}
+
+.navbar-brand:hover {
+  color: #f4a1b0; /* Light Rose */
+}
+
+.nav-link {
+  color: #d88ca5; /* Muted Pink */
+  font-weight: 500;
+  margin-left: 1rem;
+  margin-right: 1rem;
+  transition: color 0.3s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: #f4a1b0; /* Light Rose */
+}
+
+/* Responsive for mobile */
+@media (max-width: 768px) {
+  .navbar-nav {
+    flex-direction: column;
+    gap: 0.8rem;
+    margin-top: 0.5rem;
+  }
+}
